@@ -49,3 +49,27 @@
 > A travel planning application focused on exploring and organizing trips across Macedonia. Designed to help users discover destinations, plan personalized itineraries, and optimize travel routes. Built with **Django REST Framework**, **Python**, and modern web technologies, with an intelligent route optimization system powered by **Google OR-Tools**.
 
 ---
+
+## 🛠️ Technologies & Tools
+
+**Programming Languages:** C, C++, Java, Python, JavaScript, Dart
+
+**Frontend:** HTML, CSS, Bootstrap, React, Tailwind CSS
+
+**Backend:** Django, Django REST Framework, Spring Boot
+
+**Databases:** PostgreSQL, MySQL, Firebase
+
+**AI & Machine Learning:** TensorFlow, Keras, Google Gemini API
+
+**Tools & Platforms:** Git, GitHub, Figma, Flutter, Jira
+
+---
+
+## 📫 Connect with me
+
+**GitHub:** Pazarkoskid
+
+**Portfolio:** Personal Portfolio
+
+**Email:** pazarkoskidaniel123@gmail.com
