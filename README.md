@@ -68,8 +68,6 @@
 
 ## 📫 Connect with me
 
-**GitHub:** Pazarkoskid
-
-**Portfolio:** Personal Portfolio
+**Portfolio:** [Personal Portfolio](https://pazarkoskid.github.io/portfolio/)
 
 **Email:** pazarkoskidaniel123@gmail.com
