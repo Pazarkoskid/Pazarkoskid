@@ -43,3 +43,9 @@
 > A full-stack educational platform where students upload learning materials (PDF/DOCX/PPTX) and AI generates quality quizzes in Macedonian. Built with **Django 5**, **Django Channels + Daphne** (WebSocket чет), **React 18 + Vite**, **Tailwind CSS**, **PostgreSQL**, and **Google Gemini API** (free tier with multi-model fallback). Features include real-time chat with online presence, friends system with notifications, manual & AI quiz creation, badges system (14 types × 4 tiers), leaderboards, instructor analytics dashboard, role-based permissions (student/instructor/moderator/admin), and dark mode.
 
 ---
+
+## ✈️ Travel Planner – Macedonia
+**🌐 [Visit App](https://travel-planner-web-yrr2.onrender.com/)** · **🔗 [View Code](https://github.com/Pazarkoskid/travel-planner)**  
+> A travel planning application focused on exploring and organizing trips across Macedonia. Designed to help users discover destinations, plan personalized itineraries, and optimize travel routes. Built with **Django REST Framework**, **Python**, and modern web technologies, with an intelligent route optimization system powered by **Google OR-Tools**.
+
+---
